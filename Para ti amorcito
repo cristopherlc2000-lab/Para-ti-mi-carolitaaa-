@@ -1,0 +1,45 @@
+# Un código para la persona que ha robado mi corazón, mi amada Carolitaaa.
+# Editado por Tu Cris, con todo mi amor.
+
+import time
+import random
+
+def dedicatoria_para_mi_carolita():
+    """Esta función imprime una dedicatoria especial y extendida para Mi Carolitaaa."""
+    
+    nombre_novia = "Mi Carolitaaa"
+    tu_nombre = "Tu Cris"
+
+    frases_de_amor = [
+        f"Hola, mi {carolitaaa}.",
+        "Quise hacer algo especial para ti, algo que fuera un reflejo de lo que siento.",
+        "Quizás no soy el mejor programador, pero cada línea de este código está hecha con el corazón.",
+        "Cada vez que te veo, el mundo se detiene. Tu sonrisa es mi lugar favorito en el universo.",
+        "Recuerdo el día que nos conocimos, y desde entonces, mi vida ha sido una aventura increíble a tu lado.",
+        "Eres mi sol en los días grises, mi calma en la tormenta, mi razón para sonreír cada mañana.",
+        "Tu inteligencia, tu bondad y tu belleza me asombran sin parar.",
+        "Eres mi mejor amiga, mi confidente, mi compañera de vida y, por supuesto, el amor de mi vida.",
+        "Gracias por ser tú, por aceptarme como soy, y por construir este amor tan bonito conmigo.",
+        "No hay palabras que describan lo inmensamente feliz que me haces.",
+        f"Prometo amarte, respetarte y cuidarte cada día de mi vida.",
+        "Porque para mí, no hay nadie en este mundo, solo tú.",
+        "Te amo con un amor que no conoce límites."
+    ]
+
+    print("\n" + "❤️" * 30)
+    print(f"💌 Para la mujer más hermosa y especial, mi {nombre_novia} 💌")
+    print("❤️" * 30 + "\n")
+
+    time.sleep(1) # Pausa para darle un toque más dramático
+
+    for frase in frases_de_amor:
+        print(f"> {frase}")
+        time.sleep(random.uniform(0.5, 1.5)) # Pausa con tiempo aleatorio para que se vea más natural
+
+    print("\n" + "--------------------------------------------------")
+    print(f"Siempre tuyo,")
+    print(f"Tu {tu_nombre}")
+    print("--------------------------------------------------\n")
+
+# Llama a la función para mostrar la dedicatoria completa
+dedicatoria_para_mi_carolita()
